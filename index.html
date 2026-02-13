@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyBuG Electronics Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="spinner"></div>
+    <p>Loading SkyBuG Electronics...</p>
+  </div>
+
+  <header>
+    <nav>
+      <div class="logo" onclick="showPage('home')">SkyBuG Shop</div>
+      <ul class="nav-links">
+        <li><a href="javascript:void(0)" onclick="showPage('home')">Home</a></li>
+        <li><a href="javascript:void(0)" onclick="showPage('products')">Products</a></li>
+        <li><a href="javascript:void(0)" onclick="showPage('about')">About</a></li>
+        <li><a href="javascript:void(0)" onclick="showPage('settings')">Settings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="page active">
+    <div class="hero">
+      <h1>Welcome to SkyBuG Electronics</h1>
+      <p>আমরা নিয়ে এসেছি আধুনিক রোবটিক্স ও ইলেকট্রনিক্স গ্যাজেট।</p>
+      <button class="btn" onclick="showPage('products')">Explore Products</button>
+    </div>
+  </section>
+
+//Product Section//
+
+  <section id="products" class="page">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="card">
+        <img src="s2.jpeg">
+        <h3>RC Car</h3>
+        <p>Price: 2200৳</p>
+        <button onclick="goToOrder('RC Car', 2200)">Buy Now</button>
+      </div>
+      <div class="card">
+        <img src="s3.png">
+        <h3>Robot Kit</h3>
+        <p>Price: 2800৳</p>
+        <button onclick="goToOrder('Robot Kit', 2800)">Buy Now</button>
+      </div>
+      <div class="card">
+        <img src="s4.jpg">
+        <h3>LED Strip</h3>
+        <p>Price: 900৳</p>
+        <button onclick="goToOrder('LED Strip', 900)">Buy Now</button>
+      </div>
+      <div class="card">
+        <img src="s5.webp">
+        <h3>LED Strip</h3>
+        <p>Price: 900৳</p>
+        <button onclick="goToOrder('LED Strip', 900)">Buy Now</button>
+      </div>
+    </div>
+    <footer class="footer-simple">All Rights Reserved © 2026</footer>
+  </section>
+
+  <section id="order-page" class="page">
+    <div class="form-container">
+      <h2>Complete Your Order</h2>
+      <form onsubmit="submitOrder(event)">
+        <input type="text" id="custName" placeholder="আপনার নাম লিখুন" required>
+        <input type="text" id="custPhone" placeholder="আপনার ফোন নম্বর" required>
+        <input type="text" id="orderProd" readonly>
+        <input type="text" id="orderPrice" readonly>
+        <button type="submit" class="submit-btn">Confirm via WhatsApp</button>
+        <h3>Payment Methods:</h3>
+      <p><b>bKash (Personal):</b> 01302133194</p>
+      <p><b>Nagad (Personal):</b> 01302133194</p>
+      <p><b>Rocket:</b> 01302133194</p>
+      <hr>
+      <p>অর্ডার কনফার্ম করার জন্য পেমেন্ট করার পর ট্রানজেকশন আইডি বা স্ক্রিনশট হোয়াটসঅ্যাপে পাঠান।</p>
+      </form>
+      <button class="back-btn" onclick="showPage('products')">Back to Shop</button>
+    </div>
+  </section>
+
+  <section id="about" class="page">
+    <h2>About Us</h2>
+    <p>আমরা বিশ্বস্ততার সাথে ইলেকট্রনিক্স পণ্য সরবরাহ করি। আমাদের লক্ষ্য সাশ্রয়ী মূল্যে সেরা টেকনোলজি আপনার হাতে পৌঁছে দেওয়া।</p>
+  </section>
+
+  <section id="settings" class="page">
+    <h2>Settings</h2>
+    <div class="settings-content">
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
